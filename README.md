@@ -4,9 +4,13 @@ Community nodes for [Volai](https://volai.cz): send SMS, place and inspect calls
 
 ## Installation
 
-### Install from the n8n UI
+### Install in n8n Cloud
 
-In self-hosted n8n, open **Settings → Community nodes → Install**, enter `n8n-nodes-volai`, and confirm the installation. Published releases are available on [npm](https://www.npmjs.com/package/n8n-nodes-volai) with GitHub Actions provenance.
+n8n has verified **Volai** and **Volai Trigger** from `n8n-nodes-volai@0.1.2`. An instance owner or admin can search for **Volai** in the nodes panel and install it from **More from the community**. If the result is missing, check **Verified community nodes** in the Cloud console. See the [n8n verified node installation guide](https://docs.n8n.io/integrations/community-nodes/installation-and-management/install-verified-community-nodes).
+
+### Install on self-hosted n8n
+
+Open **Settings > Community nodes > Install**, enter `n8n-nodes-volai`, and confirm the installation. Published releases are available on [npm](https://www.npmjs.com/package/n8n-nodes-volai) with GitHub Actions provenance.
 
 ### Install from the GitHub archive
 
@@ -25,8 +29,6 @@ npm install /path/to/n8n-nodes-volai-0.1.1.tgz
 ```
 
 For Docker, run these commands in the n8n container and use the path where you copied the archive. Make sure the custom-node directory persists when the container is recreated. In queue mode, install the package wherever n8n loads workflow nodes. See the [official n8n manual installation guide](https://docs.n8n.io/integrations/community-nodes/installation-and-management/manual-installation/).
-
-Verification through the n8n Creator Portal has been requested and automated checks passed. The demo video for version 0.1.1 was submitted on 12 November 2026. Manual review requested an English translation of a trigger code comment, which is included in the 0.1.2 patch. The package is not yet approved as a verified community node, and n8n Cloud availability is not confirmed.
 
 The public source repository is [radekklein92/n8n-nodes-volai](https://github.com/radekklein92/n8n-nodes-volai). Future releases use the `publish.yml` GitHub Actions workflow with npm provenance. Its default `stage` mode uploads a candidate using a stage-only `NPM_TOKEN`; an npm maintainer then approves it with 2FA. After configuring an npm Trusted Publisher for this repository and workflow, `publish` mode can publish directly. Never commit registry credentials.
 
